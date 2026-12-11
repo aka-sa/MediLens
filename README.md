@@ -323,5 +323,3 @@ We welcome contributions! Areas where you can help:
 - Paper: [Qwen2-VL: Enhancing Vision-Language Model's Perception of the World at Any Resolution](https://arxiv.org/abs/2409.12191)
 - GitHub: [github.com/QwenLM/Qwen2-VL](https://github.com/QwenLM/Qwen2-VL)
 - Hugging Face: [Qwen/Qwen2-VL-2B-Instruct](https://huggingface.co/Qwen/Qwen2-VL-2B-Instruct)
-- [![Watch the video](https://youtube.com)]([https://youtu.be](https://www.youtube.com/watch?v=SDxyFpFLzkY))
-
